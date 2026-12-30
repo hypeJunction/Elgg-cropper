@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/cropper",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "Cropper form input for Elgg",
     "homepage": "http://hypejunction.com",
